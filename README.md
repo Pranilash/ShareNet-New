@@ -1,7 +1,3 @@
-Got it 👍 Since your repo **ShareNet-New** is still in frontend-only stage, the README should explain what ShareNet is, what features are implemented/planned, project structure, and how someone can run it locally.
-Here’s a professional but beginner-friendly **README.md** you can directly paste in your repo:
-
-```markdown
 # 📱 ShareNet
 
 **ShareNet** is a Flutter-based mobile application designed to make **sharing and borrowing items** simple, transparent, and engaging.  
@@ -46,25 +42,23 @@ The project is currently focused on **frontend development** (UI/UX, navigation,
 
 ## 📂 Project Structure
 ```
-
 lib/
-├── main.dart
-├── models/
-│    └── item.dart
-├── screens/
-│    ├── home\_screen.dart
-│    ├── feed\_screen.dart
-│    ├── chat\_screen.dart
-│    ├── profile\_screen.dart
-│    └── login\_screen.dart
-├── widgets/
-│    ├── item\_card.dart
-│    ├── stat\_card.dart
-│    └── ...
-└── services/
-└── (reserved for future backend integration)
-
-````
+ ├── main.dart
+ ├── models/
+ │    └── item.dart
+ ├── screens/
+ │    ├── home_screen.dart
+ │    ├── feed_screen.dart
+ │    ├── chat_screen.dart
+ │    ├── profile_screen.dart
+ │    └── login_screen.dart
+ ├── widgets/
+ │    ├── item_card.dart
+ │    ├── stat_card.dart
+ │    └── ...
+ └── services/
+      └── (reserved for future backend integration)
+```
 
 ---
 
@@ -88,15 +82,12 @@ lib/
    ```bash
    git clone https://github.com/<your-username>/ShareNet-New.git
    cd ShareNet-New
-````
-
+   ```
 2. Get dependencies:
-
    ```bash
    flutter pub get
    ```
 3. Run the app:
-
    ```bash
    flutter run
    ```
@@ -104,27 +95,21 @@ lib/
 ---
 
 ## 🤝 Contributing
-
-Contributions are welcome!
-
-* Fork the repo
-* Create a feature branch
-* Commit changes
-* Open a Pull Request 🎉
+Contributions are welcome!  
+- Fork the repo  
+- Create a feature branch  
+- Commit changes  
+- Open a Pull Request 🎉  
 
 ---
 
 ## 📌 Status
-
-🚧 **Under active development** – currently frontend only.
+🚧 **Under active development** – currently frontend only.  
 Next milestone: backend integration with Firebase (Auth, Database, Storage).
 
 ---
 
 ## 📜 License
-
 This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details.
 
 ---
-
-
